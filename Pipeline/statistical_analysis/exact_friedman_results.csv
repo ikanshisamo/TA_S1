@@ -1,0 +1,5 @@
+Scenario,Metric,Models,N,K,Friedman Q,Total Permutations,Extreme Permutations,Exact p-value,Alpha,Decision,Interpretation
+S1,Macro F1-Score,"Baseline, V1, V2, V3",3,4,5.800000000000004,13824,2040,0.14756944444444445,0.05,H0 gagal ditolak,Tidak signifikan
+S2,Macro F1-Score,"V1, V2, V3",3,3,4.666666666666664,216,42,0.19444444444444445,0.05,H0 gagal ditolak,Tidak signifikan
+S3,Training Time,"Baseline, V1, V2, V3",3,4,9.0,13824,24,0.001736111111111111,0.05,H0 ditolak,Signifikan
+S4,Training Time,"V1, V2, V3",3,3,6.0,216,6,0.027777777777777776,0.05,H0 ditolak,Signifikan
